@@ -43,7 +43,7 @@ jobs:
         run: docker build -t mago:${{ github.ref_name }} .
       - name: Save artifact
         run: docker save mago:${{ github.ref_name }} | gzip > mago-image.tar.gz
-      - uses: actions/upload-artifact@v3
+      - uses: actions/upload-artifact@v7
         with:
           name: mago-docker
           path: mago-image.tar.gz
