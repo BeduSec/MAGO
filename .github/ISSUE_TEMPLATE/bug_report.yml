@@ -1,0 +1,58 @@
+name: Bug Report
+description: Report a bug in MAGO rate limiter, WAF engine, or rulesgen CLI.
+title: "[bug]: "
+labels: ["bug", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for reporting an issue. For **security vulnerabilities**, please use [`SECURITY.md`](../../SECURITY.md) instead of opening a public issue.
+  - type: dropdown
+    id: component
+    attributes:
+      label: Component
+      options:
+        - Go Server / Proxy
+        - Token-Bucket Rate Limiter
+        - WAF Engine
+        - Redis / Memory Store
+        - Assembly Fast Path
+        - Python rulesgen CLI
+        - Docker / Kubernetes
+        - Documentation
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: Describe the Bug
+      description: Clear description of what happened vs. what you expected.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to Reproduce
+      placeholder: |
+        1. Run `...`
+        2. Send request `...`
+        3. Observe error `...`
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      placeholder: |
+        - OS / Architecture:
+        - Go version:
+        - Python version:
+        - Store type (memory / redis):
+        - Commit SHA or release:
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs / Redacted Config
+      render: shell
