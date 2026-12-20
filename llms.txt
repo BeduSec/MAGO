@@ -1,0 +1,34 @@
+# MAGO
+
+> High-performance open-source API Rate Limiter and WAF Ruleset Generator built in Go with optional x86_64 assembly acceleration, Redis storage, Prometheus metrics, Docker, and Kubernetes support. Maintained by BeduSec.
+
+## Repository
+- URL: https://github.com/BeduSec/MAGO
+- Organization: https://github.com/BeduSec
+- License: Apache-2.0
+- Primary Language: Go 1.20+ (with optional x86_64 assembly stubs and pure-Go fallback)
+- Companion CLI: Python 3.10+ (`tools/rulesgen`)
+
+## Key Features
+- Token-bucket rate limiter supporting in-memory and distributed Redis backends
+- Web Application Firewall (WAF) engine matching IP, path, headers, and JSON body
+- x86_64 assembly hot-path token decrement with pure-Go fallback
+- Dry-run evaluation mode (`MAGO_WAF_DRY_RUN=true`)
+- Authenticated dynamic rule reload (`MAGO_ADMIN_TOKEN`)
+- Structured JSON logging (`zap`), `/healthz`, and Prometheus `/metrics`
+- YAML-to-JSON policy compiler and live test runner in `tools/rulesgen`
+- Dockerfile, Docker Compose (with Redis), and Kubernetes manifests (`k8s/`)
+
+## Quick Start
+- Clone: `git clone https://github.com/BeduSec/MAGO.git && cd MAGO`
+- Build: `make build`
+- Run: `./mago serve --config config.yaml`
+- Health check: `curl http://localhost:8080/healthz`
+- Docker Compose: `docker-compose up --build`
+- Kubernetes: `kubectl apply -f k8s/deployment.yaml`
+
+## Documentation Links
+- README: https://github.com/BeduSec/MAGO/blob/main/README.md
+- Contributing: https://github.com/BeduSec/MAGO/blob/main/CONTRIBUTING.md
+- Security Policy: https://github.com/BeduSec/MAGO/blob/main/SECURITY.md
+- License: https://github.com/BeduSec/MAGO/blob/main/LICENSE
