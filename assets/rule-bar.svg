@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 12" width="1200" height="12">
+  <style>
+    @keyframes scan {
+      0% { transform: translateX(-220px); }
+      100% { transform: translateX(1200px); }
+    }
+    .beam { animation: scan 4.2s cubic-bezier(0.4, 0, 0.2, 1) infinite; }
+  </style>
+  <rect x="0" y="5" width="1200" height="2" fill="#1E232B" />
+  <rect x="0" y="4" width="220" height="4" fill="#C4FF00" class="beam" />
+</svg>
