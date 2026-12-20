@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security Vulnerability (Private Disclosure)
+    url: https://github.com/BeduSec/MAGO/security/advisories/new
+    about: Privately report security vulnerabilities without creating a public issue.
+  - name: Documentation & Support
+    url: https://github.com/BeduSec/MAGO/blob/main/SUPPORT.md
+    about: Check setup, configuration, and troubleshooting guidance.
