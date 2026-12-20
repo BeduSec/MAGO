@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 184" width="1200" height="184">
+  <style>
+    .bg { fill: #0B0D10; }
+    .grotesk { font-family: 'Space Grotesk', 'Helvetica Neue', Arial, sans-serif; }
+    .mono { font-family: 'JetBrains Mono', 'IBM Plex Mono', Consolas, monospace; }
+    .big { font-size: 64px; font-weight: 800; letter-spacing: -2.5px; fill: #F5F6F7; }
+    .motto { font-size: 12px; font-weight: 500; letter-spacing: 2px; fill: #7D8590; }
+    @keyframes blink {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.25; }
+    }
+    .dot { animation: blink 2s ease-in-out infinite; }
+  </style>
+
+  <rect width="1200" height="184" class="bg" />
+  <rect x="0.75" y="0.75" width="1198.5" height="182.5" fill="none" stroke="#22272F" stroke-width="1.5" />
+  <rect x="0" y="0" width="1200" height="4" fill="#C4FF00" />
+
+  <text x="44" y="96" class="grotesk big">BEDUSEC <tspan fill="#C4FF00">/</tspan> MAGO</text>
+  <line x1="44" y1="120" x2="1156" y2="120" stroke="#22272F" stroke-width="1" />
+
+  <rect x="44" y="142" width="10" height="10" fill="#C4FF00" class="dot" />
+  <text x="64" y="151" class="mono motto">VIVIAMO PER IL RISPETTO</text>
+  <text x="1156" y="151" text-anchor="end" class="mono motto">GITHUB.COM / BEDUSEC / MAGO</text>
+</svg>
