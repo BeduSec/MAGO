@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use MAGO in research, security engineering benchmarks, or publications, please cite it using this metadata."
+title: "MAGO: High-Performance API Rate Limiter and WAF Ruleset Generator"
+type: software
+authors:
+  - name: "BeduSec"
+  - alias: "iciiwhite"
+repository-code: "https://github.com/BeduSec/MAGO"
+url: "https://github.com/BeduSec/MAGO"
+license: "Apache-2.0"
+keywords:
+  - golang
+  - rate-limiter
+  - api-rate-limiter
+  - web-application-firewall
+  - waf
+  - api-security
+  - token-bucket
+  - redis
+  - prometheus
+  - kubernetes
+  - x86-64-assembly
